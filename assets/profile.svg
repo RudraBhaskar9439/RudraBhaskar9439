@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="262" viewBox="0 0 960 262" role="img" aria-label="Rudra Bhaskar, open-source AI developer and GSoC mentor at OWASP">
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c1426"/><stop offset="1" stop-color="#19254b"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#98adfa" opacity=".25"/></pattern></defs>
+<rect width="960" height="262" rx="18" fill="url(#bg)"/><path d="M555 0H960V161H555Z" fill="url(#grid)"/>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path stroke="#75efca" d="M571 80H934"/>
+<path stroke="#a399ff" d="M617 80C653 80 649 30 688 30H756C795 30 789 80 827 80"/>
+<path stroke="#ffca71" d="M709 80C749 80 740 131 784 131H837C876 131 871 80 913 80"/>
+<circle cx="617" cy="80" r="9" fill="#131e3b" stroke="#75efca"/><circle cx="709" cy="80" r="9" fill="#131e3b" stroke="#75efca"/><circle cx="827" cy="80" r="9" fill="#131e3b" stroke="#75efca"/><circle cx="913" cy="80" r="9" fill="#131e3b" stroke="#75efca"/><circle cx="688" cy="30" r="9" fill="#131e3b" stroke="#a399ff"/><circle cx="756" cy="30" r="9" fill="#131e3b" stroke="#a399ff"/><circle cx="784" cy="131" r="9" fill="#131e3b" stroke="#ffca71"/><circle cx="837" cy="131" r="9" fill="#131e3b" stroke="#ffca71"/></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f6f9ff">
+<text x="38" y="40" font-family="monospace" font-size="17" letter-spacing="3" fill="#75efca">OPEN SOURCE / AI</text>
+<text x="35" y="101" font-size="60" font-weight="700" letter-spacing="-2">Rudra Bhaskar</text>
+<text x="39" y="139" font-size="23" fill="#cfdbf5">Coding agents &amp; faster LLM inference</text>
+<path stroke="#435375" d="M38 162H922M333 180V242M629 180V242"/>
+<text x="38" y="206" font-weight="700" font-size="31" fill="#75efca">GSoC Mentor</text><text x="39" y="235" font-size="20">OWASP · 2026</text><text x="334" y="206" font-weight="700" font-size="31" fill="#bcb2ff">Top 1.7%</text><text x="335" y="235" font-size="20">Kaggle · Dec 2026</text><text x="630" y="206" font-weight="700" font-size="31" fill="#ffca71">$3,000</text><text x="631" y="235" font-size="20">ETHGlobal Mumbai</text></g></svg>
